@@ -3,31 +3,34 @@
    ========================================================================== */
 
 /* Colors */
-$gray                       : #1976d2 !default;
+$gray                       : #1A1A1A !default; // Using client text color for general gray
 $dark-gray                  : mix(#000, $gray, 40%) !default;
 $darker-gray                : mix(#000, $gray, 60%) !default;
 $light-gray                 : mix(#fff, $gray, 50%) !default;
 $lighter-gray               : mix(#fff, $gray, 90%) !default;
 
 $body-color                 : #fff !default;
-$background-color           : #f0fff0 !default;
+$background-color           : #FFFFFF !default; // Client Background
 $code-background-color      : $lighter-gray !default;
 $code-background-color-dark : $light-gray !default;
-$text-color                 : $dark-gray !default;
+$text-color                 : #1A1A1A !default; // Client Text
 $border-color               : $lighter-gray !default;
 
-$primary-color              : $gray !default;
-$success-color              : #27ae60 !default;
-$warning-color              : #e67e22 !default;
-$danger-color               : #c0392b !default;
-$info-color                 : #03a9f4 !default;
+$primary-color              : #3661A2 !default; // Client Primary
+$secondary-color            : #87C7E2 !default; // Client Secondary
+$tertiary-color             : #DF9368 !default; // Client Accent
+
+$success-color              : $primary-color !default; // Using client primary
+$warning-color              : $tertiary-color !default; // Using client accent
+$danger-color               : mix(#000, $tertiary-color, 20%) !default; // Darker accent for danger
+$info-color                 : $secondary-color !default; // Using client secondary
 
 /* links */
-$link-color                 : #393e46 !default;
-$link-color-hover           : mix(#000, $link-color, 25%) !default;
+$link-color                 : $primary-color !default; // Using client primary
+$link-color-hover           : $tertiary-color !default; // Using client accent
 $link-color-visited         : mix(#fff, $link-color, 25%) !default;
-$masthead-link-color        : $primary-color !default;
-$masthead-link-color-hover  : mix(#000, $primary-color, 25%) !default;
+$masthead-link-color        : $text-color !default; // Using client text color
+$masthead-link-color-hover  : $tertiary-color !default; // Using client accent
 
 /* notices */
 $notice-background-mix: 90% !default;

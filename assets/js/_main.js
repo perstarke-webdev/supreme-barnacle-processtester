@@ -134,3 +134,36 @@ $(function() {
     }
   });
 });
+
+// Testimonial Slider
+$(document).ready(function(){
+    let slideIndex = 0;
+    const slides = $(".testimonial-item");
+    const dots = $(".dot");
+
+    function showSlides() {
+        slides.hide();
+        dots.removeClass("active");
+        slideIndex++;
+        if (slideIndex > slides.length) {slideIndex = 1}
+        $(slides[slideIndex-1]).show();
+        $(dots[slideIndex-1]).addClass("active");
+        setTimeout(showSlides, 5000); // Change image every 5 seconds
+    }
+
+    function currentSlide(n) {
+      slideIndex = n;
+      slides.hide();
+      dots.removeClass("active");
+      $(slides[slideIndex]).show();
+      $(dots[slideIndex]).addClass("active");
+    }
+
+    dots.on("click", function() {
+      currentSlide($(this).data("slide"));
+    });
+
+    if (slides.length > 0) {
+      showSlides();
+    }
+});
